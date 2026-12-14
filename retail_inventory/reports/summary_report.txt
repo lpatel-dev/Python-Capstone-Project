@@ -1,0 +1,12 @@
+RETAIL INVENTORY SUMMARY
+========================
+Total Products: 10
+Total Quantity: 230
+Total Inventory Value: 742600.00
+Average Product Price: 7159.00
+
+CATEGORY VALUES
+Electronics: 634600.00
+Groceries: 6000.00
+Clothing: 18000.00
+Furniture: 84000.00

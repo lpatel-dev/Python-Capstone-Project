@@ -1,0 +1,11 @@
+price,store_id,min_stock,quantity,product_name,product_id,category
+55000.0,S01,5,10,Laptop,P101,Electronics
+500.0,S01,20,50,Mouse,P102,Electronics
+1200.0,S01,10,8,Keyboard,P103,Electronics
+60.0,S02,30,100,Rice,P104,Groceries
+800.0,S02,10,15,Shirt,P105,Clothing
+1500.0,S03,5,4,Shoes,P106,Clothing
+30.0,S03,20,0,Milk,P107,Groceries
+3500.0,S01,5,12,Chair,P108,Furniture
+7000.0,S02,8,6,Table,P109,Furniture
+2000.0,S03,10,25,Headphones,P110,Electronics

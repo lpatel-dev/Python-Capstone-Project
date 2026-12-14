@@ -1,0 +1,38 @@
+[
+    {
+        "product_id": "P103",
+        "product_name": "Keyboard",
+        "category": "Electronics",
+        "price": 1200.0,
+        "quantity": 8,
+        "min_stock": 10,
+        "store_id": "S01"
+    },
+    {
+        "product_id": "P106",
+        "product_name": "Shoes",
+        "category": "Clothing",
+        "price": 1500.0,
+        "quantity": 4,
+        "min_stock": 5,
+        "store_id": "S03"
+    },
+    {
+        "product_id": "P107",
+        "product_name": "Milk",
+        "category": "Groceries",
+        "price": 30.0,
+        "quantity": 0,
+        "min_stock": 20,
+        "store_id": "S03"
+    },
+    {
+        "product_id": "P109",
+        "product_name": "Table",
+        "category": "Furniture",
+        "price": 7000.0,
+        "quantity": 6,
+        "min_stock": 8,
+        "store_id": "S02"
+    }
+]
