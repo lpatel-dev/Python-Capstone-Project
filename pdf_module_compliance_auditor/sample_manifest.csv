@@ -1,0 +1,4 @@
+filename,module_code,page_count,file_size_kb,has_toc,has_images,author,status
+intro_to_python.pdf,PY-001,24,512.5,true,true,Training Team,final
+loops_and_functions.pdf,PY-002,0,210.0,false,true,Training Team,review
+broken_name.docx,PY-ABC,18,0,false,false,,published

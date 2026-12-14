@@ -1,0 +1,11 @@
+{
+    "total_files": 2,
+    "compliant_count": 2,
+    "non_compliant_count": 0,
+    "compliance_rate": 100.0,
+    "issues_by_file": {},
+    "summary_by_module": {
+        "DB-101": 100.0,
+        "WEB-201": 100.0
+    }
+}\n

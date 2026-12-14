@@ -1,0 +1,23 @@
+{
+    "total_files": 3,
+    "compliant_count": 1,
+    "non_compliant_count": 2,
+    "compliance_rate": 33.33,
+    "issues_by_file": {
+        "loops_and_functions.pdf": [
+            "INVALID_PAGE_COUNT"
+        ],
+        "broken_name.docx": [
+            "INVALID_FILENAME",
+            "INVALID_MODULE_CODE",
+            "INVALID_FILE_SIZE",
+            "INVALID_STATUS",
+            "MISSING_AUTHOR"
+        ]
+    },
+    "summary_by_module": {
+        "PY-001": 100.0,
+        "PY-002": 0.0,
+        "PY-ABC": 0.0
+    }
+}\n

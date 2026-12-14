@@ -1,0 +1,22 @@
+[
+    {
+        "filename": "database_basics.pdf",
+        "module_code": "DB-101",
+        "page_count": 32,
+        "file_size_kb": 640.25,
+        "has_toc": true,
+        "has_images": false,
+        "author": "Curriculum Team",
+        "status": "final"
+    },
+    {
+        "filename": "web_fundamentals.pdf",
+        "module_code": "WEB-201",
+        "page_count": 15,
+        "file_size_kb": 300.0,
+        "has_toc": "true",
+        "has_images": "false",
+        "author": "Content Team",
+        "status": "review"
+    }
+]
